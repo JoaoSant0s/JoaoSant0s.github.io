@@ -46,6 +46,7 @@ Selecting a new place replaces the current selection. Older forecast files may r
 | --- | --- |
 | Remove the selected place, saved places and downloaded forecasts | Tap the location at the top of the forecast, then **Forget all locations and forecasts**. Your source preferences remain. |
 | Stop future device location requests | In Android, open **Settings → Apps → Weather: Nature Elements → Permissions → Location** and deny access. To stop the app from reusing saved coordinates, also forget your locations. |
+| Remove saved locations, forecasts and preferences | Open **Settings → Manage my data → Delete all local data**. Confirm and wait for the verification result. See [Data deletion](./Data%20Deletion.md) for help or to submit an email request. |
 | Remove all local app data, including preferences | Use **Clear storage** in Android’s app settings or uninstall the app. Menu names vary by device. |
 
 ## Security, advertising and external links
